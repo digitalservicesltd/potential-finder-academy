@@ -49,13 +49,7 @@
 <header>
  <nav class="wrap" aria-label="Main navigation">
   <a class="brand" href="#home" aria-label="Potential Finder Academy home">
-   <svg viewBox="0 0 56 64" aria-hidden="true" fill="none" stroke="currentColor">
-    <path stroke-width="2" d="M3 4Q15 5 28 1Q41 5 53 4V30Q53 49 28 62Q3 49 3 30Z"/>
-    <path d="M7 8Q19 9 28 5Q37 9 49 8V30Q49 47 28 57Q7 47 7 30Z"/>
-    <path d="M11 29L22 17L27 23L35 14L46 29L35 20L26 30L22 23Z" fill="currentColor" stroke="none"/>
-    <path d="M13 32Q20 31 28 36Q36 31 43 32V42Q36 41 28 46Q20 41 13 42ZM28 36V46M15 45L28 50L41 45" stroke-width="1.8"/>
-    <path d="M27 9L28 13L32 14L28 15L27 19L26 15L22 14L26 13Z" fill="currentColor" stroke="none"/>
-   </svg>
+   <img src="images/logo.png" alt="" width="1190" height="1216">
    <span>Potential Finder<small>Academy</small></span>
   </a>
   <div id="navMenu">
@@ -77,23 +71,25 @@
     <p class="lead">At Potential Finder Academy, students in <span style="white-space:nowrap">Classes 1&ndash;12</span> learn to ask questions and work through problems independently.</p>
     <a class="pill" href="#story">Explore the Academy <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
    </div>
-   <div class="art" aria-hidden="true">
-    <svg class="chart" viewBox="-400 -400 800 800">
+   <div class="art">
+    <svg class="chart" aria-hidden="true" viewBox="-400 -400 800 800">
      <circle r="291" stroke-dasharray="1 6" stroke-width="5"/><circle r="307"/><circle r="359" stroke-dasharray="2 8"/>
      <g id="engraving"></g>
      <path d="M-385 0H385M0-387V385" opacity=".48"/>
      <path fill="currentColor" transform="translate(-307 0)" d="M0-9L2-2L9 0L2 2L0 9L-2 2L-9 0L-2-2Z"/><path fill="currentColor" transform="translate(307 0)" d="M0-9L2-2L9 0L2 2L0 9L-2 2L-9 0L-2-2Z"/><path fill="currentColor" transform="translate(0 -307)" d="M0-9L2-2L9 0L2 2L0 9L-2 2L-9 0L-2-2Z"/><path fill="currentColor" transform="translate(217 -217)" d="M0-9L2-2L9 0L2 2L0 9L-2 2L-9 0L-2-2Z"/><path fill="currentColor" transform="translate(-217 217)" d="M0-9L2-2L9 0L2 2L0 9L-2 2L-9 0L-2-2Z"/>
     </svg>
-    <img class="scene active" src="images/optimized/sphere-1254.webp" srcset="images/optimized/sphere-720.webp 720w, images/optimized/sphere-1254.webp 1254w" sizes="(max-width:760px) 85vw, 48vw" fetchpriority="high" alt="">
-    <img class="scene" alt="" data-art="scope">
-    <img class="scene" alt="" data-art="quill">
+    <div class="slides">
+     <img class="scene active" fetchpriority="high" alt="">
+     <img class="scene" fetchpriority="low" alt="">
+     <img class="scene" fetchpriority="low" alt="">
+    </div>
    </div>
   </div>
   <div class="wrap foot">
    <a href="#story" class="scroll"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg> Scroll to discover</a>
-   <div class="controls" aria-label="Hero illustrations">
+   <div class="controls" aria-label="Academy photographs">
     <span id="count" aria-live="polite">01</span><span class="track"></span><span>03</span>
-    <button class="circle prev" aria-label="Previous illustration"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button><button class="circle" aria-label="Next illustration"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button class="circle prev" aria-label="Previous photograph"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button><button class="circle" aria-label="Next photograph"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
    </div>
   </div>
  </section>

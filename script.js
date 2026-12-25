@@ -122,10 +122,7 @@ const ornaments = {
     quatrefoil: [4, 'M-207-207C-207-414 207-414 207-207'],
     prism: [6, 'M0-360L312 180H-312Z'],
     grid: [4, 'M-290-290H290V290M-265-265H265V265'],
-    waves: [14, 'M-305-120C-240-430 240-430 305-120'],
     sundial: [60, 'M0-368V-314'],
-    orbit: [3, 'M0-380C-238-380-238 380 0 380C238 380 238-380 0-380Z'],
-    facets: [8, 'M0-355L251-251L0 355Z']
 };
 
 function refreshEdition() {
@@ -140,12 +137,23 @@ editions.all.forEach(({name, tokens}, index) => {
     const preview = document.createElement('span');
     preview.style.background = 'linear-gradient(115deg,' + tokens.base + ' 36%,' + tokens.glow + ' 37% 69%,' + tokens.accent + ' 70%)';
     button.append(preview, name);
+    button.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'touch') return;
+        editions.preview(index);
+        refreshEdition();
+    });
     button.addEventListener('click', () => {
         editions.select(index);
         refreshEdition();
     });
     paletteList.append(button);
 });
+function restoreSelection() {
+    editions.preview(editions.current);
+    refreshEdition();
+}
+paletteList.addEventListener('pointerleave', restoreSelection);
+explorer.addEventListener('close', restoreSelection);
 refreshEdition();
 document.querySelector('.themes').addEventListener('click', () => {
     setMenuOpen(false);
@@ -162,21 +170,45 @@ document.querySelector('#random').addEventListener('click', () => {
 });
 
 const scenes = [...document.querySelectorAll('.scene')];
+const academyPhotos = [
+    ['desk', 'The teaching desk at Potential Finder Academy', '50% 48%'],
+    ['pfa-learning-room-1280', 'Inside the academy classroom', '35% 50%'],
+    ['books', 'Books and notebooks on the teaching desk', '36% 50%'],
+    ['pfa-founder-1280', 'Pankaj Kumar, founder of Potential Finder Academy', '50% 0%']
+];
+
+// Shuffle without replacement and vary the opening image between visits.
+for (let i = academyPhotos.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [academyPhotos[i], academyPhotos[j]] = [academyPhotos[j], academyPhotos[i]];
+}
+try {
+    if (localStorage.getItem('pfa.cover') === academyPhotos[0][0]) {
+        academyPhotos.push(academyPhotos.shift());
+    }
+    localStorage.setItem('pfa.cover', academyPhotos[0][0]);
+} catch { /* Shuffling still works without storage. */ }
+
+scenes.forEach((scene, index) => {
+    const [file, alt, position] = academyPhotos[index];
+    scene.alt = alt;
+    scene.style.objectPosition = position;
+    scene.src = 'images/optimized/' + file + '.webp';
+    scene.setAttribute('aria-hidden', index !== 0);
+});
+
 let sceneIndex = 0;
 async function changeScene(delta) {
     sceneIndex = (sceneIndex + delta + scenes.length) % scenes.length;
     const selected = scenes[sceneIndex];
-    if (!selected.src) {
-        const path = 'images/optimized/' + selected.dataset.art;
-        selected.sizes = scenes[0].sizes;
-        selected.srcset = path + '-720.webp 720w, ' + path + '-1254.webp 1254w';
-        selected.src = path + '-1254.webp';
-    }
     if (selected.decode) {
         try { await selected.decode(); } catch { return; }
     }
     if (selected !== scenes[sceneIndex]) return;
-    scenes.forEach(scene => scene.classList.toggle('active', scene === selected));
+    scenes.forEach(scene => {
+        scene.classList.toggle('active', scene === selected);
+        scene.setAttribute('aria-hidden', scene !== selected);
+    });
     document.querySelector('#count').textContent = '0' + (sceneIndex + 1);
     document.querySelector('.track').style.setProperty('--progress', (sceneIndex + 1) / scenes.length * 100 + '%');
 }
