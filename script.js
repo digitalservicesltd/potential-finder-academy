@@ -110,22 +110,77 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
     document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
 }
 
+const explorer = document.querySelector('#explorer');
+const paletteList = document.querySelector('#editions');
+const engraving = document.querySelector('#engraving');
+
+// One small radial engraving per edition, drawn from a single repeated stroke.
+const ornaments = {
+    meridian: [6, 'M0-324C-160-220-160 220 0 324C160 220 160-220 0-324Z'],
+    petals: [12, 'M0-360Q-180-160 0 0Q180-160 0-360Z'],
+    compass: [8, 'M-70-180L0-383L70-180M0-383V-236'],
+    quatrefoil: [4, 'M-207-207C-207-414 207-414 207-207'],
+    prism: [6, 'M0-360L312 180H-312Z'],
+    grid: [4, 'M-290-290H290V290M-265-265H265V265'],
+    waves: [14, 'M-305-120C-240-430 240-430 305-120'],
+    sundial: [60, 'M0-368V-314'],
+    orbit: [3, 'M0-380C-238-380-238 380 0 380C238 380 238-380 0-380Z'],
+    facets: [8, 'M0-355L251-251L0 355Z']
+};
+
+function refreshEdition() {
+    const [repeat, stroke] = ornaments[document.documentElement.dataset.motif];
+    engraving.innerHTML = Array.from({length:repeat}, (_, i) =>
+        '<path d="' + stroke + '" transform="rotate(' + (360*i/repeat) + ')"/>').join('');
+    [...paletteList.children].forEach((button,i) => button.setAttribute('aria-pressed', i === editions.current));
+}
+
+editions.all.forEach(({name, tokens}, index) => {
+    const button = document.createElement('button');
+    const preview = document.createElement('span');
+    preview.style.background = 'linear-gradient(115deg,' + tokens.base + ' 36%,' + tokens.glow + ' 37% 69%,' + tokens.accent + ' 70%)';
+    button.append(preview, name);
+    button.addEventListener('click', () => {
+        editions.select(index);
+        refreshEdition();
+    });
+    paletteList.append(button);
+});
+refreshEdition();
+document.querySelector('.themes').addEventListener('click', () => {
+    setMenuOpen(false);
+    explorer.showModal();
+    paletteList.children[editions.current].focus({preventScroll:true});
+});
+explorer.querySelector('.close').addEventListener('click', () => explorer.close());
+explorer.addEventListener('click', event => {
+    if (event.clientX < explorer.getBoundingClientRect().left && event.target === explorer) explorer.close();
+});
+document.querySelector('#random').addEventListener('click', () => {
+    editions.random();
+    refreshEdition();
+});
+
 const scenes = [...document.querySelectorAll('.scene')];
 let sceneIndex = 0;
 async function changeScene(delta) {
     sceneIndex = (sceneIndex + delta + scenes.length) % scenes.length;
     const selected = scenes[sceneIndex];
-    if (selected.dataset.src && !selected.src) selected.src = selected.dataset.src;
+    if (!selected.src) {
+        const path = 'images/optimized/' + selected.dataset.art;
+        selected.sizes = scenes[0].sizes;
+        selected.srcset = path + '-720.webp 720w, ' + path + '-1254.webp 1254w';
+        selected.src = path + '-1254.webp';
+    }
     if (selected.decode) {
         try { await selected.decode(); } catch { return; }
     }
     if (selected !== scenes[sceneIndex]) return;
     scenes.forEach(scene => scene.classList.toggle('active', scene === selected));
-    document.querySelector('.birds').style.opacity = sceneIndex ? 0 : 1;
     document.querySelector('#count').textContent = '0' + (sceneIndex + 1);
     document.querySelector('.track').style.setProperty('--progress', (sceneIndex + 1) / scenes.length * 100 + '%');
 }
-const viewer = document.querySelector('dialog');
+const viewer = document.querySelector('#viewer');
 const photo = viewer.querySelector('img');
 const photos = [...document.querySelectorAll('.gallery img')];
 let photoIndex = 0;

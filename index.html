@@ -16,7 +16,8 @@
     <meta property="og:image" content="https://potentialfinder.online/images/optimized/pfa-learning-room-1280.webp">
     <meta property="og:image:width" content="1280">
     <meta property="og:image:height" content="902">
-    <link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/cormorant-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <script src="themes.js"></script>
     <link rel="stylesheet" href="style.css">
     <script type="application/ld+json">
     {
@@ -47,56 +48,69 @@
 </svg>
 <header>
  <nav class="wrap" aria-label="Main navigation">
-  <a class="brand" href="#home">
-   <svg viewBox="0 0 50 44" aria-hidden="true"><path fill="currentColor" d="M12 20 24 0l10 16 4-5-3-1 10-4-1 11-3-2-8 10-9-15-9 14zM0 43l12-18 4 3 8-10 7 7-3 4-4-4-8 10-3-3-4 7h3l3-4 3 2-6 6zm14 0 11-14 2 2-9 12zm15-11 4-5 6 6-5-9 4-4 12 23h-6z"/></svg>
+  <a class="brand" href="#home" aria-label="Potential Finder Academy home">
+   <svg viewBox="0 0 56 64" aria-hidden="true" fill="none" stroke="currentColor">
+    <path stroke-width="2" d="M3 4Q15 5 28 1Q41 5 53 4V30Q53 49 28 62Q3 49 3 30Z"/>
+    <path d="M7 8Q19 9 28 5Q37 9 49 8V30Q49 47 28 57Q7 47 7 30Z"/>
+    <path d="M11 29L22 17L27 23L35 14L46 29L35 20L26 30L22 23Z" fill="currentColor" stroke="none"/>
+    <path d="M13 32Q20 31 28 36Q36 31 43 32V42Q36 41 28 46Q20 41 13 42ZM28 36V46M15 45L28 50L41 45" stroke-width="1.8"/>
+    <path d="M27 9L28 13L32 14L28 15L27 19L26 15L22 14L26 13Z" fill="currentColor" stroke="none"/>
+   </svg>
    <span>Potential Finder<small>Academy</small></span>
   </a>
   <div id="navMenu">
-   <a href="#home" aria-current="location">Home</a><a href="#story">About</a><a href="#programs">Programs</a><a href="#founder">Founder</a><a href="#life">Gallery</a>
+   <a href="#story">About</a><a href="#programs">Programs</a><a href="#founder">Founder</a><a href="#life">Gallery</a><a href="#contact">Contact</a>
   </div>
-  <a class="pill outline" href="#contact">Get in touch <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <button class="themes" aria-haspopup="dialog" aria-controls="explorer" aria-label="Explore themes">
+   <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="8"/><path d="M16 8a8 8 0 0 1 0 16Z" fill="currentColor"/><path d="M16 5V0" transform="rotate(0 16 16)"/><path d="M16 5V2.5" transform="rotate(22.5 16 16)"/><path d="M16 5V0" transform="rotate(45 16 16)"/><path d="M16 5V2.5" transform="rotate(67.5 16 16)"/><path d="M16 5V0" transform="rotate(90 16 16)"/><path d="M16 5V2.5" transform="rotate(112.5 16 16)"/><path d="M16 5V0" transform="rotate(135 16 16)"/><path d="M16 5V2.5" transform="rotate(157.5 16 16)"/><path d="M16 5V0" transform="rotate(180 16 16)"/><path d="M16 5V2.5" transform="rotate(202.5 16 16)"/><path d="M16 5V0" transform="rotate(225 16 16)"/><path d="M16 5V2.5" transform="rotate(247.5 16 16)"/><path d="M16 5V0" transform="rotate(270 16 16)"/><path d="M16 5V2.5" transform="rotate(292.5 16 16)"/><path d="M16 5V0" transform="rotate(315 16 16)"/><path d="M16 5V2.5" transform="rotate(337.5 16 16)"/></svg>
+   Themes <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5"/></svg>
+  </button>
   <button class="nav__toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span></button>
  </nav>
 </header>
 <main id="main">
  <section id="home" aria-label="Academy introduction">
-  <div class="scenes">
-   <picture class="scene active"><source media="(max-width:760px)" srcset="images/optimized/dawn-small.webp"><img src="images/optimized/dawn.webp" alt="" fetchpriority="high"></picture>
-   <img class="scene" data-src="images/optimized/study.webp" alt="">
-   <img class="scene" data-src="images/optimized/pfa-learning-room-1280.webp" alt="">
-  </div>
-  <svg class="birds" viewBox="0 0 260 106" aria-hidden="true">
-   <defs><path id="wing" d="M0 0Q12 1 16 6Q21 1 32 3Q22 4 16 10Q12 4 0 0"/></defs>
-   <use href="#wing" transform="translate(12 70) rotate(12) scale(.52)"/><use href="#wing" transform="translate(62 51) rotate(-12) scale(.85)"/><use href="#wing" transform="translate(94 76) scale(.45)"/><use href="#wing" transform="translate(125 22) rotate(-8)"/><use href="#wing" transform="translate(174 42) rotate(9) scale(.58)"/><use href="#wing" transform="translate(212 8) rotate(-18) scale(.5)"/>
-  </svg>
-  <div class="wrap intro">
-   <p class="label">Aundi Khas, Nurpur</p>
-   <h1>Potential Finder<br><em>Academy</em></h1>
-   <p class="lead">A neighbourhood academy for <span style="white-space:nowrap">Classes 1–12</span> in the foothills of Himachal Pradesh.</p>
-   <a class="pill" href="#story">Explore the academy <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <div class="hero wrap">
+   <div class="intro">
+    <p class="label">Aundi Khas · Nurpur, Himachal Pradesh</p>
+    <h1>Where potential<br><em>takes shape.</em></h1>
+    <p class="lead">At Potential Finder Academy, students in <span style="white-space:nowrap">Classes 1&ndash;12</span> learn to ask questions and work through problems independently.</p>
+    <a class="pill" href="#story">Explore the Academy <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+   </div>
+   <div class="art" aria-hidden="true">
+    <svg class="chart" viewBox="-400 -400 800 800">
+     <circle r="291" stroke-dasharray="1 6" stroke-width="5"/><circle r="307"/><circle r="359" stroke-dasharray="2 8"/>
+     <g id="engraving"></g>
+     <path d="M-385 0H385M0-387V385" opacity=".48"/>
+     <path fill="currentColor" transform="translate(-307 0)" d="M0-9L2-2L9 0L2 2L0 9L-2 2L-9 0L-2-2Z"/><path fill="currentColor" transform="translate(307 0)" d="M0-9L2-2L9 0L2 2L0 9L-2 2L-9 0L-2-2Z"/><path fill="currentColor" transform="translate(0 -307)" d="M0-9L2-2L9 0L2 2L0 9L-2 2L-9 0L-2-2Z"/><path fill="currentColor" transform="translate(217 -217)" d="M0-9L2-2L9 0L2 2L0 9L-2 2L-9 0L-2-2Z"/><path fill="currentColor" transform="translate(-217 217)" d="M0-9L2-2L9 0L2 2L0 9L-2 2L-9 0L-2-2Z"/>
+    </svg>
+    <img class="scene active" src="images/optimized/sphere-1254.webp" srcset="images/optimized/sphere-720.webp 720w, images/optimized/sphere-1254.webp 1254w" sizes="(max-width:760px) 85vw, 48vw" fetchpriority="high" alt="">
+    <img class="scene" alt="" data-art="scope">
+    <img class="scene" alt="" data-art="quill">
+   </div>
   </div>
   <div class="wrap foot">
-   <a href="#story" class="scroll"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg> Scroll to explore</a>
-   <div class="controls" aria-label="Hero images">
+   <a href="#story" class="scroll"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg> Scroll to discover</a>
+   <div class="controls" aria-label="Hero illustrations">
     <span id="count" aria-live="polite">01</span><span class="track"></span><span>03</span>
-    <button class="circle prev" aria-label="Previous scene"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button><button class="circle" aria-label="Next scene"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button class="circle prev" aria-label="Previous illustration"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button><button class="circle" aria-label="Next illustration"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
    </div>
   </div>
  </section>
- <section class="wrap split" id="story">
-  <div class="photo reveal"><img loading="lazy" src="images/optimized/desk.webp" alt="Books and laptop at the academy’s sunlit teaching desk"></div>
+ <section id="story" class="wrap split">
   <div class="reveal">
    <p class="label">About the academy</p>
-   <h2>A place to ask <em>questions.</em></h2>
-   <p>Pankaj Kumar founded Potential Finder Academy in Aundi Khas to help students in and around Nurpur work through the parts of schoolwork they find difficult.</p>
-   <p>A lesson might begin with a question at the whiteboard. We break the idea into steps, practise it together and give students time to try it on their own.</p>
-   <a class="link" href="#programs">Our academic programs <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+   <h2>Every lesson starts with <em>a question.</em></h2>
+   <p>Pankaj Kumar founded Potential Finder Academy in Aundi Khas to help students in and around Nurpur make sense of difficult schoolwork.</p>
+   <p>At the whiteboard, we take a question apart, work through an example together and give each student time to try the next one independently.</p>
+   <a class="link" href="#programs">Academic programs <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
+  <figure class="photo reveal"><img loading="lazy" src="images/optimized/desk.webp" alt="Books and laptop at the academy’s teaching desk"></figure>
  </section>
  <section id="programs">
   <div class="wrap reveal">
    <p class="label">Academic programs</p>
-   <h2>From primary to <em>Class 12.</em></h2>
+   <h2>The <em>curriculum.</em></h2>
    <details name="grade"><summary><small>01</small><strong>Primary</strong><span>Classes 1–5</span><span>Foundational learning</span><i></i></summary><p>We guide younger learners through schoolwork step by step. Ask us which subjects are available for your child’s class. <a href="#contact">Enquire <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></p></details>
    <details name="grade"><summary><small>02</small><strong>Middle</strong><span>Classes 6–8</span><span>Mathematics & Science</span><i></i></summary><p>We use examples from the NCERT curriculum to introduce concepts and work through practice questions. <a href="#contact">Enquire <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></p></details>
    <details name="grade"><summary><small>03</small><strong>Secondary</strong><span>Classes 9–10</span><span>Mathematics & Science</span><i></i></summary><p>Students revisit difficult topics and practise solving NCERT problems. Contact us for current chapter coverage. <a href="#contact">Enquire <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></p></details>
@@ -114,13 +128,12 @@
   <div class="photo reveal"><img loading="lazy" src="images/optimized/pfa-founder-1280.webp" srcset="images/optimized/pfa-founder-640.webp 640w, images/optimized/pfa-founder-1280.webp 1107w" sizes="(max-width:760px) 90vw, 38vw" alt="Pankaj Kumar"></div>
  </section>
  <section id="life" class="wrap reveal">
-  <p class="label">Gallery</p>
-  <h2>Life at the <em>academy.</em></h2>
+  <p class="label">Facilities gallery</p>
+  <h2>Inside <em>the academy.</em></h2>
   <div class="gallery">
    <button class="photo"><img loading="lazy" src="images/optimized/pfa-learning-room-1280.webp" alt="Inside the classroom"><span>Inside the classroom <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></span></button>
    <button class="photo"><img loading="lazy" src="images/optimized/pfa-whiteboard-notes-1280.webp" alt="Whiteboard lessons"><span>Whiteboard lessons <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></span></button>
    <button class="photo"><img loading="lazy" src="images/optimized/books.webp" alt="Study materials"><span>Study materials <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></span></button>
-   <button class="photo"><img loading="lazy" src="images/optimized/birthday.webp" alt="Birthday celebration"><span>Birthday celebration <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></span></button>
    <button class="photo"><img loading="lazy" src="images/optimized/washroom.webp" alt="Washroom basin"><span>Washroom basin <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></span></button>
    <button class="photo"><img loading="lazy" src="images/optimized/facilities.webp" alt="Washroom"><span>Washroom <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></span></button>
   </div>
@@ -144,10 +157,17 @@
   <footer class="wrap"><span>© <span id="currentYear">2026</span> Potential Finder Academy</span><a href="#home">Back to top <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></footer>
  </section>
 </main>
-<dialog aria-label="Academy gallery">
+<dialog id="viewer" aria-label="Facilities gallery">
  <button class="circle close" aria-label="Close gallery">×</button>
  <img alt="">
  <div class="controls"><button class="circle prev" aria-label="Previous photograph"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button><span aria-live="polite"></span><button class="circle" aria-label="Next photograph"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button></div>
+</dialog>
+<dialog id="explorer" aria-labelledby="explorer-title">
+ <button class="close circle" aria-label="Close themes">&times;</button>
+ <p class="label">Appearance</p>
+ <h3 id="explorer-title">Explore <em>themes</em></h3>
+ <div id="editions"></div>
+ <button class="link" id="random">Random theme <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h3C11 6 13 18 19 18h3m-4-4 4 4-4 4M2 18h3c2 0 3-2 5-4m4-5c1-2 3-3 5-3h3m-4-4 4 4-4 4"/></svg></button>
 </dialog>
 <script src="script.js" defer></script>
 </body>
