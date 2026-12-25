@@ -1,293 +1,356 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Potential Finder Academy | Turning Potential into Performance</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <meta name="description" content="Premium coaching for Math, Physics, and Chemistry by Pankaj Kumar. B.Ed, HP TET & CTET Qualified. Classes 6th–12th.">
-    <meta property="og:title" content="Potential Finder Academy">
-    <meta property="og:description" content="Expert Math, Physics & Chemistry Coaching — Classes 6th to 12th">
-    <meta property="og:image" content="https://potentialfinder.online/images/logo.png">
-    <meta property="og:url" content="https://potentialfinder.online">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#183c30">
+    <title>Potential Finder Academy | Classes 1–12 in Nurpur</title>
+    <meta name="description" content="Potential Finder Academy in Aundi Khas, Nurpur offers learning support for Classes 1–12. Meet founder Pankaj Kumar and enquire about subjects, fees and available batches.">
+    <link rel="canonical" href="https://potentialfinder.online/">
+    <link rel="icon" href="fevicon.ico" type="image/x-icon">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Potential Finder Academy">
+    <meta property="og:title" content="Potential Finder Academy | Aundi Khas, Nurpur">
+    <meta property="og:description" content="A local academy for Classes 1–12 in Aundi Khas, Nurpur. Explore the learning space and ask about admissions.">
+    <meta property="og:url" content="https://potentialfinder.online/">
+    <meta property="og:image" content="https://potentialfinder.online/images/optimized/pfa-learning-room-1280.webp">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="902">
     <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Potential Finder Academy",
+      "url": "https://potentialfinder.online/",
+      "logo": "https://potentialfinder.online/images/optimized/pfa-logo-640.webp",
+      "description": "A local academy serving Classes 1–12 in Aundi Khas, Nurpur, Himachal Pradesh.",
+      "telephone": "+918219928236",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Aundi Khas",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Pankaj Kumar"
+      }
+    }
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- ══ Navbar ══ -->
-    <nav class="nav" id="nav">
-        <div class="nav__wrap">
-            <a href="#" class="nav__logo"><img src="images/logo.png" alt="Potential Finder Academy" class="nav__logo-img"></a>
-            <button class="nav__toggle" id="navToggle" aria-label="Menu"><span class="nav__bar"></span></button>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Potential Finder Academy home">
+                <img src="images/optimized/pfa-logo-640.webp" width="640" height="654" alt="" fetchpriority="high">
+                <span class="brand__text">
+                    <strong>Potential Finder</strong>
+                    <span>Academy · Aundi Khas</span>
+                </span>
+            </a>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open navigation menu">
+                <span></span><span></span>
+            </button>
             <ul class="nav__menu" id="navMenu">
-                <li><a href="#hero" class="nav__link active">Home</a></li>
-                <li><a href="#about" class="nav__link">About</a></li>
-                <li><a href="#courses" class="nav__link">Courses</a></li>
-                <li><a href="#results" class="nav__link">Results</a></li>
-                <li><a href="#contact" class="nav__link">Contact</a></li>
-                <li><a href="https://wa.me/918894868857" target="_blank" class="nav__cta">Start Learning <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
+                <li><a href="#story">Our story</a></li>
+                <li><a href="#programs">Classes</a></li>
+                <li><a href="#approach">Teaching</a></li>
+                <li><a href="#life">Life at PFA</a></li>
+                <li><a href="#progress">Results</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a class="nav__admissions" href="#admissions">Admissions <span aria-hidden="true">↗</span></a></li>
             </ul>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
-    <!-- ══ Hero — Video Background ══ -->
-    <section class="hero" id="hero">
-        <div class="hero__bg">
-            <img src="images/hero-bg.webp" alt="" class="hero__bg-img" id="heroBgImg">
-            <video class="hero__bg-video" id="heroBgVideo" src="images/introoo.mp4" muted playsinline loop preload="metadata"></video>
-            <div class="hero__overlay"></div>
-        </div>
-        <div class="hero__inner">
-            <div class="hero__content" id="heroContent">
-                <div class="reveal">
-                    <span class="hero__tag"><span class="hero__tag-dot"></span>CTET & HP TET Qualified</span>
-                </div>
-                <h1 class="hero__heading reveal">Unlock your<br>true <em>potential.</em></h1>
-                <p class="hero__sub reveal">Expert coaching in Mathematics, Physics & Chemistry for classes 6th–12th. Small batches. Concept-first learning. Real results.</p>
-                <div class="hero__btns reveal">
-                    <a href="https://wa.me/918894868857?text=Hi, I'd like to know about your coaching programs" target="_blank" class="btn btn--gold">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-                        Talk on WhatsApp
-                    </a>
-                    <a href="#courses" class="btn btn--ghost">Explore Courses</a>
-                </div>
-            </div>
-            <div class="hero__trust reveal">
-                <div class="hero__trust-chip"><strong>150+</strong><span>Students Taught</span></div>
-                <div class="hero__trust-sep"></div>
-                <div class="hero__trust-chip"><strong>2×</strong><span>CTET Qualified</span></div>
-                <div class="hero__trust-sep"></div>
-                <div class="hero__trust-chip"><strong>3+</strong><span>Years Experience</span></div>
-            </div>
-        </div>
-        <div class="hero__scroll"><div class="hero__scroll-line"></div></div>
-    </section>
-
-    <!-- ══ About ══ -->
-    <section class="sec" id="about">
-        <div class="container">
-            <header class="sec__head">
-                <span class="sec__label">About</span>
-                <h2 class="sec__title">Meet Your Mentor</h2>
-            </header>
-            <div class="about__grid">
-                <div class="about__photo reveal-left">
-                    <div class="about__img-wrap">
-                        <img src="images/instructor.webp" alt="Pankaj Kumar" loading="lazy">
+    <main id="main">
+        <section class="hero" id="home" aria-labelledby="heroTitle">
+            <div class="container hero__grid">
+                <div class="hero__copy">
+                    <p class="eyebrow"><span class="eyebrow__mark"></span> A local academy in Aundi Khas, Nurpur</p>
+                    <h1 id="heroTitle">A steady place to <em>learn and grow.</em></h1>
+                    <p class="hero__intro">Potential Finder Academy supports students from Class 1 to Class 12 with clear explanations, guided practice and room to ask questions.</p>
+                    <div class="hero__actions">
+                        <a class="button button--gold" href="#admissions">Enquire about admissions <span aria-hidden="true">↗</span></a>
+                        <a class="text-link" href="#programs">Explore classes <span aria-hidden="true">↓</span></a>
                     </div>
+                    <p class="hero__place">Aundi Khas <span aria-hidden="true">·</span> Nurpur <span aria-hidden="true">·</span> Kangra, Himachal Pradesh</p>
                 </div>
-                <div class="about__body">
-                    <p class="about__role reveal">Pankaj Kumar — Founder & Lead Instructor</p>
-                    <p class="about__bio reveal">A passionate educator with over 3 years of experience shaping young minds. Specializing in Mathematics, Physics, and Chemistry for classes 6th to 12th. My approach centres on making complex concepts accessible and igniting curiosity in every student.</p>
-                    <div class="about__quals reveal">
-                        <div class="qual">
-                            <span class="qual__ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
-                            <div><strong>B.Sc (Non-Medical)</strong><span>Science Graduate</span></div>
-                        </div>
-                        <div class="qual">
-                            <span class="qual__ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-                            <div><strong>B.Ed</strong><span>Bachelor of Education</span></div>
-                        </div>
-                        <div class="qual qual--hl">
-                            <span class="qual__ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-                            <div><strong>HP TET Qualified</strong><span>State Level</span></div>
-                        </div>
-                        <div class="qual qual--hl">
-                            <span class="qual__ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg></span>
-                            <div><strong>CTET Qualified (2×)</strong><span>National Level</span></div>
-                        </div>
-                    </div>
-                    <blockquote class="about__quote reveal">"Every student has infinite potential. My job is to help them discover it."</blockquote>
+                <figure class="hero__photo">
+                    <img
+                        src="images/optimized/pfa-learning-room-1280.webp"
+                        srcset="images/optimized/pfa-learning-room-640.webp 640w, images/optimized/pfa-learning-room-1280.webp 1280w"
+                        sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1100px) 48vw, 560px"
+                        width="1280"
+                        height="902"
+                        alt="An empty learning room at Potential Finder Academy, with floor seating and a whiteboard"
+                        fetchpriority="high"
+                        decoding="async">
+                    <figcaption><span class="photo-index">01</span> A glimpse of the learning space</figcaption>
+                </figure>
+            </div>
+            <div class="hero__bottom container" aria-label="Academy overview">
+                <span>Classes <strong>1–12</strong></span>
+                <span>Founder <strong>Pankaj Kumar</strong></span>
+                <a href="#contact">Find us in Nurpur <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+
+        <section class="story section" id="story" aria-labelledby="storyTitle">
+            <div class="container story__grid">
+                <div class="section-heading">
+                    <p class="eyebrow">The academy</p>
+                    <h2 id="storyTitle">Growing with our students, one lesson at a time.</h2>
+                </div>
+                <div class="story__body">
+                    <p>Potential Finder Academy is a neighbourhood learning space founded by Pankaj Kumar in Aundi Khas. The academy has been operating for approximately 8–9 months.</p>
+                    <p>Today, around 30–40 students are enrolled. PFA has previously welcomed around 60 students. We share these figures as a snapshot of the academy’s journey—not as a promise of results or class size.</p>
+                    <a class="text-link text-link--dark" href="#founder">Meet the founder <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="story__facts" aria-label="Academy facts">
+                    <div><strong>1–12</strong><span>Classes served</span></div>
+                    <div><strong>~30–40</strong><span>Students enrolled now</span></div>
+                    <div><strong>~60</strong><span>Previously enrolled</span></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ══ Courses ══ -->
-    <section class="sec sec--alt" id="courses">
-        <div class="container">
-            <header class="sec__head">
-                <span class="sec__label">Programs</span>
-                <h2 class="sec__title">Courses Built for Growth</h2>
-                <p class="sec__sub">Structured coaching that transforms understanding, not just grades.</p>
-            </header>
-            <div class="courses__grid">
-                <div class="card reveal">
-                    <span class="card__badge">Popular</span>
-                    <div class="card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
-                    <h3 class="card__title">Foundation Program</h3>
-                    <p class="card__sub">Class 6th – 10th</p>
-                    <ul class="card__list">
-                        <li>Conceptual Clarity in Math & Science</li>
-                        <li>NCERT Focused Approach</li>
-                        <li>Regular Tests & Assessments</li>
-                        <li>Doubt Clearing Sessions</li>
-                        <li>Parent-Teacher Meetings</li>
+        <section class="programs section section--paper" id="programs" aria-labelledby="programsTitle">
+            <div class="container">
+                <div class="section-heading section-heading--wide">
+                    <div>
+                        <p class="eyebrow">Classes and subjects</p>
+                        <h2 id="programsTitle">Support for every stage of school.</h2>
+                    </div>
+                    <p>Ask us about current subject coverage, fees and batch availability for your child’s class.</p>
+                </div>
+                <div class="program-grid">
+                    <article class="program">
+                        <p class="program__number">01 / PRIMARY</p>
+                        <h3>Classes 1–5</h3>
+                        <p>Foundational learning for younger students.</p>
+                        <p class="program__detail">Please enquire about the subjects currently supported for primary grades.</p>
+                    </article>
+                    <article class="program">
+                        <p class="program__number">02 / MIDDLE</p>
+                        <h3>Classes 6–8</h3>
+                        <p>Mathematics and Science support.</p>
+                        <p class="program__detail">An NCERT-focused approach to strengthening understanding.</p>
+                    </article>
+                    <article class="program">
+                        <p class="program__number">03 / SECONDARY</p>
+                        <h3>Classes 9–10</h3>
+                        <p>Mathematics and Science support.</p>
+                        <p class="program__detail">An NCERT-focused approach; ask about current course coverage.</p>
+                    </article>
+                    <article class="program">
+                        <p class="program__number">04 / SENIOR SECONDARY</p>
+                        <h3>Classes 11–12</h3>
+                        <p>Mathematics, Physics and Chemistry.</p>
+                        <p class="program__detail">Ask about subject combinations and board-exam preparation.</p>
+                    </article>
+                </div>
+                <p class="programs__note">Subjects and seats can vary by class. Confirm what is currently available before planning a visit.</p>
+            </div>
+        </section>
+
+        <section class="approach section" id="approach" aria-labelledby="approachTitle">
+            <div class="container approach__grid">
+                <div class="approach__visual">
+                    <img
+                        src="images/optimized/pfa-whiteboard-notes-1280.webp"
+                        srcset="images/optimized/pfa-whiteboard-notes-640.webp 640w, images/optimized/pfa-whiteboard-notes-1280.webp 1280w"
+                        sizes="(max-width: 760px) calc(100vw - 40px), 540px"
+                        width="1280"
+                        height="960"
+                        alt="Lesson notes written on a classroom whiteboard"
+                        loading="lazy"
+                        decoding="async">
+                    <span class="approach__caption">Learning made visible</span>
+                </div>
+                <div class="approach__content">
+                    <p class="eyebrow">How we teach</p>
+                    <h2 id="approachTitle">Understanding comes before memorising.</h2>
+                    <p class="approach__lead">Lessons make space for explanation, practice and questions—not just copying answers.</p>
+                    <ul class="approach__list">
+                        <li><span>01</span><div><strong>Start with the idea</strong><p>Break a topic into clear, manageable steps.</p></div></li>
+                        <li><span>02</span><div><strong>Work it through</strong><p>Use whiteboard examples, practice and notebook work to make learning concrete.</p></div></li>
+                        <li><span>03</span><div><strong>Ask and revisit</strong><p>Make time for doubts, questions and feedback as students build confidence.</p></div></li>
                     </ul>
-                    <div class="card__tags"><span>Mathematics</span><span>Physics</span><span>Chemistry</span></div>
-                    <a href="https://wa.me/918894868857?text=Hi, I'm interested in Foundation Program (Class 6-10)" target="_blank" class="btn btn--gold btn--full">Enroll Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
                 </div>
-                <div class="card reveal">
-                    <span class="card__badge card__badge--alt">Advanced</span>
-                    <div class="card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
-                    <h3 class="card__title">Advanced Program</h3>
-                    <p class="card__sub">Class 11th – 12th</p>
-                    <ul class="card__list">
-                        <li>In-depth Subject Mastery</li>
-                        <li>Board Exam Preparation</li>
-                        <li>JEE / NEET Foundation</li>
-                        <li>Previous Year Paper Practice</li>
-                        <li>Personal Mentorship</li>
+            </div>
+        </section>
+
+        <section class="life section section--green" id="life" aria-labelledby="lifeTitle">
+            <div class="container">
+                <div class="life__heading">
+                    <div>
+                        <p class="eyebrow eyebrow--light">Life at PFA</p>
+                        <h2 id="lifeTitle">A real look at learning here.</h2>
+                    </div>
+                    <p>Everyday classroom details tell a more honest story than stock photos. These views show the room and board work without identifying students.</p>
+                </div>
+                <div class="life__gallery">
+                    <figure class="gallery-item gallery-item--wide">
+                        <img
+                            src="images/optimized/pfa-whiteboard-practice-1280.webp"
+                            srcset="images/optimized/pfa-whiteboard-practice-640.webp 640w, images/optimized/pfa-whiteboard-practice-1280.webp 1280w"
+                            sizes="(max-width: 760px) calc(100vw - 40px), 58vw"
+                            width="1280"
+                            height="960"
+                            alt="A whiteboard used for classroom teaching and practice"
+                            loading="lazy"
+                            decoding="async">
+                        <figcaption><span>01</span> Whiteboard practice</figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--portrait">
+                        <img
+                            src="images/optimized/pfa-learning-space-detail-640.webp"
+                            srcset="images/optimized/pfa-learning-space-detail-640.webp 640w, images/optimized/pfa-learning-space-detail-1280.webp 1280w"
+                            sizes="(max-width: 760px) calc(100vw - 44px), 350px"
+                            width="1280"
+                            height="2162"
+                            alt="An empty view of the academy learning room, with a whiteboard and floor seating"
+                            loading="lazy"
+                            decoding="async">
+                        <figcaption><span>02</span> Inside the classroom</figcaption>
+                    </figure>
+                </div>
+                <p class="life__privacy">Student faces and group portraits are not shown here because permission for public display has not been confirmed.</p>
+            </div>
+        </section>
+
+        <section class="founder section" id="founder" aria-labelledby="founderTitle">
+            <div class="container founder__grid">
+                <figure class="founder__portrait">
+                    <img
+                        src="images/optimized/pfa-founder-1280.webp"
+                        srcset="images/optimized/pfa-founder-640.webp 640w, images/optimized/pfa-founder-1280.webp 1107w"
+                        sizes="(max-width: 640px) calc(100vw - 44px), (max-width: 900px) 42vw, 410px"
+                        width="1107"
+                        height="1352"
+                        alt="Pankaj Kumar, founder of Potential Finder Academy"
+                        loading="lazy"
+                        decoding="async">
+                    <figcaption>Founder &amp; educator</figcaption>
+                </figure>
+                <div class="founder__content">
+                    <p class="eyebrow">Meet the founder</p>
+                    <h2 id="founderTitle">Pankaj Kumar</h2>
+                    <p class="founder__role">Founder, Potential Finder Academy</p>
+                    <p>Pankaj founded PFA to support students in and around Aundi Khas. His academic and teaching qualifications include:</p>
+                    <ul class="qualification-list">
+                        <li>B.Sc. (Non-Medical)</li>
+                        <li>B.Ed.</li>
+                        <li>HP TET qualified</li>
+                        <li>CTET qualified twice</li>
                     </ul>
-                    <div class="card__tags"><span>Mathematics</span><span>Physics</span><span>Chemistry</span></div>
-                    <a href="https://wa.me/918894868857?text=Hi, I'm interested in Advanced Program (Class 11-12)" target="_blank" class="btn btn--gold btn--full">Enroll Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a class="text-link text-link--dark" href="#contact">Talk with Pankaj <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ══ Results ══ -->
-    <section class="sec" id="results">
-        <div class="container">
-            <header class="sec__head">
-                <span class="sec__label">Impact</span>
-                <h2 class="sec__title">Numbers That Speak</h2>
-            </header>
-            <div class="stats">
-                <div class="stat reveal">
-                    <span class="stat__num" data-target="150">0</span><span class="stat__suf">+</span>
-                    <p class="stat__lbl">Students Taught</p>
+        <section class="proof section section--paper" id="progress" aria-labelledby="progressTitle">
+            <div class="container proof__grid">
+                <div>
+                    <p class="eyebrow">Progress and trust</p>
+                    <h2 id="progressTitle">Real progress deserves real evidence.</h2>
                 </div>
-                <div class="stat reveal">
-                    <span class="stat__num" data-target="3">0</span><span class="stat__suf">+</span>
-                    <p class="stat__lbl">Core Subjects</p>
-                </div>
-                <div class="stat stat--hl reveal">
-                    <span class="stat__num" data-target="2">0</span><span class="stat__suf">×</span>
-                    <p class="stat__lbl">CTET Qualified</p>
-                </div>
-                <div class="stat reveal">
-                    <span class="stat__num" data-target="3">0</span><span class="stat__suf">+</span>
-                    <p class="stat__lbl">Years Experience</p>
+                <div class="proof__body">
+                    <p>No verified examination results or approved parent and student testimonials are published here.</p>
+                    <p>Ask the academy how learning is supported for your child’s class, or arrange a visit to see the teaching space for yourself.</p>
+                    <a class="text-link text-link--dark" href="#admissions">Ask about learning support <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ══ Testimonials ══ -->
-    <section class="sec sec--alt" id="testimonials">
-        <div class="container">
-            <header class="sec__head">
-                <span class="sec__label">Feedback</span>
-                <h2 class="sec__title">What Parents & Students Say</h2>
-            </header>
-            <div class="testimonials">
-                <div class="testi reveal">
-                    <div class="testi__stars">★★★★★</div>
-                    <blockquote>"My son's marks in Mathematics improved significantly. Pankaj sir explains even the toughest topics in a simple way."</blockquote>
-                    <div class="testi__who">
-                        <span class="testi__av">RS</span>
-                        <div><strong>Rajesh Sharma</strong><span>Parent · Class 10th</span></div>
-                    </div>
+        <section class="admissions section" id="admissions" aria-labelledby="admissionsTitle">
+            <div class="container admissions__grid">
+                <div class="admissions__intro">
+                    <p class="eyebrow">Admissions</p>
+                    <h2 id="admissionsTitle">Start with a simple conversation.</h2>
+                    <p>Choose a class and, if you know it, a subject. We’ll open WhatsApp with a ready-to-send enquiry. No student name or personal details are collected on this website.</p>
+                    <ol class="admission-steps">
+                        <li><span>1</span>Ask about subjects, current fees and available batches.</li>
+                        <li><span>2</span>Confirm a suitable time to visit the academy.</li>
+                        <li><span>3</span>Discuss what support fits your child’s class.</li>
+                    </ol>
                 </div>
-                <div class="testi reveal">
-                    <div class="testi__stars">★★★★★</div>
-                    <blockquote>"Real-life examples made everything click. I scored 90+ in my board exams thanks to the concept-based teaching here."</blockquote>
-                    <div class="testi__who">
-                        <span class="testi__av">AT</span>
-                        <div><strong>Ankit Thakur</strong><span>Student · Class 12th</span></div>
-                    </div>
-                </div>
-                <div class="testi reveal">
-                    <div class="testi__stars">★★★★★</div>
-                    <blockquote>"Small batch size means personal attention. My daughter went from average to topping her class in Chemistry."</blockquote>
-                    <div class="testi__who">
-                        <span class="testi__av">SD</span>
-                        <div><strong>Sunita Devi</strong><span>Parent · Class 9th</span></div>
-                    </div>
+                <div class="enquiry-panel">
+                    <p class="enquiry-panel__eyebrow">Your enquiry</p>
+                    <label for="classSelect">Class</label>
+                    <select id="classSelect" name="class">
+                        <option value="1">Class 1</option>
+                        <option value="2">Class 2</option>
+                        <option value="3">Class 3</option>
+                        <option value="4">Class 4</option>
+                        <option value="5">Class 5</option>
+                        <option value="6">Class 6</option>
+                        <option value="7">Class 7</option>
+                        <option value="8">Class 8</option>
+                        <option value="9">Class 9</option>
+                        <option value="10">Class 10</option>
+                        <option value="11">Class 11</option>
+                        <option value="12">Class 12</option>
+                    </select>
+                    <label for="subjectSelect">Subject</label>
+                    <select id="subjectSelect" name="subject">
+                        <option value="Please advise which subjects are available">Please advise which subjects are available</option>
+                    </select>
+                    <a class="button button--gold button--wide" id="enquiryLink" href="https://wa.me/918894868857?text=Hello%20Potential%20Finder%20Academy%2C%20please%20tell%20me%20about%20current%20classes%2C%20subjects%2C%20fees%20and%20batch%20availability." target="_blank" rel="noopener noreferrer">Continue on WhatsApp <span aria-hidden="true">↗</span></a>
+                    <p class="enquiry-panel__note">Fees and timings are shared directly so you can confirm current details.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ══ Contact ══ -->
-    <section class="sec" id="contact">
-        <div class="container">
-            <header class="sec__head">
-                <span class="sec__label">Contact</span>
-                <h2 class="sec__title">Start Your Journey</h2>
-                <p class="sec__sub">Ready to grow? Reach out — we'd love to help.</p>
-            </header>
-            <div class="contact__grid">
-                <div class="ccard reveal">
-                    <div class="ccard__ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-                    <h3>Call Us</h3>
-                    <p>Speak directly with Pankaj Kumar</p>
-                    <a href="tel:+918219928236" class="ccard__cta">+91 82199 28236 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-                    <span class="ccard__meta">Mon–Sat · 9 AM – 7 PM</span>
+        <section class="contact section section--green" id="contact" aria-labelledby="contactTitle">
+            <div class="container">
+                <div class="contact__heading">
+                    <p class="eyebrow eyebrow--light">Visit or get in touch</p>
+                    <h2 id="contactTitle">Come see the learning space.</h2>
+                    <p>Message or call to confirm availability and get the exact campus location before travelling.</p>
                 </div>
-                <div class="ccard reveal">
-                    <div class="ccard__ic ccard__ic--wa"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
-                    <h3>WhatsApp</h3>
-                    <p>Quick replies for all queries</p>
-                    <a href="https://wa.me/918894868857" target="_blank" class="ccard__cta">+91 88948 68857 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-                    <span class="ccard__meta">Replies within 1 hour</span>
+                <div class="contact__grid">
+                    <article class="contact-item">
+                        <p class="contact-item__label">Call</p>
+                        <h3>Speak with the academy</h3>
+                        <a href="tel:+918219928236">+91 82199 28236 <span aria-hidden="true">↗</span></a>
+                    </article>
+                    <article class="contact-item">
+                        <p class="contact-item__label">WhatsApp</p>
+                        <h3>Ask an admissions question</h3>
+                        <a href="https://wa.me/918894868857" target="_blank" rel="noopener noreferrer">+91 88948 68857 <span aria-hidden="true">↗</span></a>
+                    </article>
+                    <article class="contact-item contact-item--location">
+                        <p class="contact-item__label">Location</p>
+                        <h3>Aundi Khas, Nurpur</h3>
+                        <address>Kangra, Himachal Pradesh, India</address>
+                        <a href="https://maps.google.com/?q=Aundi+Khas%2C+Nurpur%2C+Kangra%2C+Himachal+Pradesh" target="_blank" rel="noopener noreferrer">Find Aundi Khas <span aria-hidden="true">↗</span></a>
+                    </article>
                 </div>
-                <div class="ccard reveal">
-                    <div class="ccard__ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-                    <h3>Visit Us</h3>
-                    <p>Campus tour & counseling</p>
-                    <address>Below Manish General Store,<br>Aundi Khas – 176202, HP</address>
-                    <a href="https://maps.google.com/?q=Aundi+Khas+176202+Himachal+Pradesh" target="_blank" class="ccard__cta">Get Directions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-                </div>
+                <p class="contact__map-note">The map link locates Aundi Khas, not a verified academy pin. Please request the precise campus location before your visit.</p>
             </div>
-            <div class="contact__map">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3393.5!2d76.85!3d31.65!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDM5JzAwLjAiTiA3NsKwNTEnMDAuMCJF!5e0!3m2!1sen!2sin!4v1710000000000" width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Academy Location"></iframe>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- ══ Footer ══ -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer__grid">
-                <div class="footer__col">
-                    <img src="images/logo.png" alt="PFA" class="footer__logo" loading="lazy">
-                    <p>Expert coaching in Mathematics, Physics, and Chemistry for Classes 6th–12th. Concept-focused learning that builds strong foundations.</p>
-                </div>
-                <div class="footer__col">
-                    <h4>Subjects</h4>
-                    <ul><li>Mathematics</li><li>Physics</li><li>Chemistry</li></ul>
-                </div>
-                <div class="footer__col">
-                    <h4>Programs</h4>
-                    <ul>
-                        <li><a href="#courses">Foundation (6–10)</a></li>
-                        <li><a href="#courses">Advanced (11–12)</a></li>
-                        <li><a href="#courses">Board Exam Prep</a></li>
-                        <li><a href="#courses">JEE/NEET Foundation</a></li>
-                    </ul>
-                </div>
-                <div class="footer__col">
-                    <h4>Contact</h4>
-                    <ul>
-                        <li><a href="tel:+918219928236">+91 82199 28236</a></li>
-                        <li><a href="https://wa.me/918894868857" target="_blank">WhatsApp: +91 88948 68857</a></li>
-                        <li>Aundi Khas – 176202</li>
-                        <li>Himachal Pradesh, India</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer__bottom">
-                <p>Potential Finder Academy © 2025</p>
-                <nav><a href="#hero">Home</a><a href="#about">About</a><a href="#courses">Courses</a><a href="#contact">Contact</a></nav>
-            </div>
+        <div class="container footer__top">
+            <a class="brand brand--footer" href="#home">
+                <img src="images/optimized/pfa-logo-640.webp" width="640" height="654" alt="" loading="lazy" decoding="async">
+                <span class="brand__text"><strong>Potential Finder</strong><span>Academy · Aundi Khas</span></span>
+            </a>
+            <p>Clear teaching. Steady learning.<br>Classes 1–12 in Aundi Khas, Nurpur.</p>
+            <a class="footer__link" href="#home">Back to top ↑</a>
+        </div>
+        <div class="container footer__bottom">
+            <span>© <span id="currentYear">2026</span> Potential Finder Academy</span>
+            <span>Nurpur, Kangra, Himachal Pradesh</span>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
