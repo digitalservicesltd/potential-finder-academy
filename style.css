@@ -37,7 +37,7 @@ nav{height:var(--bar);border-bottom:1px solid var(--edge);transition:height .5s 
 #navMenu a{position:relative;padding:10px 0}
 #navMenu a:after{content:"";position:absolute;bottom:4px;left:0;width:100%;height:1px;background:var(--accent);transform:scaleX(0);transition:transform .35s}
 #navMenu a:is([aria-current],:hover):after{transform:scaleX(1)}
-.themes{font-size:14px;gap:11px;border-left:1px solid var(--edge);padding-left:clamp(20px,2.6vw,44px)}
+.themes{touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;font-size:14px;gap:11px;border-left:1px solid var(--edge);padding-left:clamp(20px,2.6vw,44px)}
 .themes svg{width:25px;fill:none;stroke:currentColor;stroke-width:1.45;color:var(--accent);transition:transform .8s}
 .themes svg:last-child{width:11px}
 .themes:hover svg:first-child{transform:rotate(180deg)}
@@ -56,10 +56,12 @@ nav{height:var(--bar);border-bottom:1px solid var(--edge);transition:height .5s 
 .intro{position:relative;z-index:1;animation:rise 1s var(--ease)}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}}
 .art{width:min(47vw,69svh,865px);aspect-ratio:1;position:absolute;left:77%;top:52%;transform:translate(-50%,-50%);pointer-events:none}
-.chart,.scene,.slides{position:absolute}
-.slides{inset:5% 6%;overflow:hidden;border-radius:50% 50% 0 0;outline:1px solid var(--accent);outline-offset:8px}
-.scene{inset:0;opacity:0;transform:scale(1.035);transition:opacity .5s,transform .85s var(--ease)}
+.scene,.chart{position:absolute}
+.scene{inset:0;opacity:0;filter:var(--finish);mix-blend-mode:screen;transform:translateY(16px) scale(.95);transition:opacity .65s,transform 1s var(--ease),filter .16s;mask-image:linear-gradient(90deg,transparent,black 14% 86%,transparent),linear-gradient(transparent,black 1% 92%,transparent);mask-composite:intersect}
 .scene.active{opacity:1;transform:none}
+.hero{z-index:auto}
+.art{mix-blend-mode:screen}
+.intro{isolation:isolate}
 .chart{width:126%;left:-13%;top:-30%;stroke:currentColor;stroke-width:.75;fill:none;color:var(--accent);opacity:.34;mask-image:linear-gradient(black 55%,transparent 82%);animation:appear 1.6s}
 #engraving{opacity:.5}
 [data-motif=grid] .chart{opacity:.22}

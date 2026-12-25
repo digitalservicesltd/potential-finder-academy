@@ -155,51 +155,89 @@ function restoreSelection() {
 paletteList.addEventListener('pointerleave', restoreSelection);
 explorer.addEventListener('close', restoreSelection);
 refreshEdition();
-document.querySelector('.themes').addEventListener('click', () => {
+const themeButton = document.querySelector('.themes');
+let holdTimer;
+let held = false;
+let justHovered = false;
+
+function switchTheme() {
+    editions.random();
+    refreshEdition();
+}
+
+function openExplorer() {
     setMenuOpen(false);
     explorer.showModal();
     paletteList.children[editions.current].focus({preventScroll:true});
+}
+
+function cancelHold() {
+    clearTimeout(holdTimer);
+}
+
+themeButton.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'mouse' || event.buttons || explorer.open) return;
+    switchTheme();
+    justHovered = true;
+});
+themeButton.addEventListener('pointerdown', event => {
+    if (!event.isPrimary || event.button !== 0) return;
+    held = false;
+    if (event.pointerType !== 'mouse') justHovered = false;
+    cancelHold();
+    holdTimer = setTimeout(() => {
+        held = true;
+        openExplorer();
+    }, 550);
+});
+for (const type of ['pointerup', 'pointercancel', 'pointerleave']) {
+    themeButton.addEventListener(type, cancelHold);
+}
+window.addEventListener('blur', cancelHold);
+themeButton.addEventListener('contextmenu', event => event.preventDefault());
+themeButton.addEventListener('click', event => {
+    // A long press or mouse entry has already handled this gesture.
+    if (!explorer.open && (event.detail === 0 || (!held && !justHovered))) switchTheme();
+    held = false;
+    justHovered = false;
+});
+themeButton.addEventListener('keydown', event => {
+    if (event.key === 'ArrowDown') {
+        event.preventDefault();
+        openExplorer();
+    }
 });
 explorer.querySelector('.close').addEventListener('click', () => explorer.close());
 explorer.addEventListener('click', event => {
     if (event.clientX < explorer.getBoundingClientRect().left && event.target === explorer) explorer.close();
 });
-document.querySelector('#random').addEventListener('click', () => {
-    editions.random();
-    refreshEdition();
-});
+document.querySelector('#random').addEventListener('click', switchTheme);
 
 const scenes = [...document.querySelectorAll('.scene')];
-const academyPhotos = [
-    ['desk', 'The teaching desk at Potential Finder Academy', '50% 48%'],
-    ['pfa-learning-room-1280', 'Inside the academy classroom', '35% 50%'],
-    ['books', 'Books and notebooks on the teaching desk', '36% 50%'],
-    ['pfa-founder-1280', 'Pankaj Kumar, founder of Potential Finder Academy', '50% 0%']
-];
-
-// Shuffle without replacement and vary the opening image between visits.
-for (let i = academyPhotos.length - 1; i > 0; i--) {
+const artwork = ['sphere', 'scope', 'quill'];
+for (let i = artwork.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [academyPhotos[i], academyPhotos[j]] = [academyPhotos[j], academyPhotos[i]];
+    [artwork[i], artwork[j]] = [artwork[j], artwork[i]];
 }
 try {
-    if (localStorage.getItem('pfa.cover') === academyPhotos[0][0]) {
-        academyPhotos.push(academyPhotos.shift());
-    }
-    localStorage.setItem('pfa.cover', academyPhotos[0][0]);
+    if (localStorage.getItem('pfa.cover') === artwork[0]) artwork.push(artwork.shift());
+    localStorage.setItem('pfa.cover', artwork[0]);
 } catch { /* Shuffling still works without storage. */ }
 
-scenes.forEach((scene, index) => {
-    const [file, alt, position] = academyPhotos[index];
-    scene.alt = alt;
-    scene.style.objectPosition = position;
-    scene.src = 'images/optimized/' + file + '.webp';
-    scene.setAttribute('aria-hidden', index !== 0);
-});
+function loadArtwork(index) {
+    const image = scenes[index];
+    if (image.src) return;
+    const base = 'images/optimized/' + artwork[index];
+    image.sizes = '(max-width:760px) 80vw, 47vw';
+    image.srcset = base + '-720.webp 720w, ' + base + '-1254.webp 1254w';
+    image.src = base + '-1254.webp';
+}
+loadArtwork(0);
 
 let sceneIndex = 0;
 async function changeScene(delta) {
     sceneIndex = (sceneIndex + delta + scenes.length) % scenes.length;
+    loadArtwork(sceneIndex);
     const selected = scenes[sceneIndex];
     if (selected.decode) {
         try { await selected.decode(); } catch { return; }
